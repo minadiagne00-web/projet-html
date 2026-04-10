@@ -1,0 +1,53 @@
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* modification section */
+
+section{
+    margin-bottom: 20px;
+}
+
+ul li{
+    list-style: none;
+display: inline;
+}
+
+ul li a{
+    text-decoration: none;
+}
+
+
+h1{
+    color: darkred;
+}
+
+table{
+    width: 70%;
+    margin: auto;
+}
+table, th{
+    border: 1 solid black ;
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+}
+img{
+    width: 200px;
+    height: 150px;
+}
+form{
+    width:50% ;
+    margin: auto;
+}
+input, textarea{
+    width: 100%;
+    margin-bottom: 10%;
+}
+button{
+    background: darkred;
+    padding: 10px;
+    color: white;
+    border: none
+}

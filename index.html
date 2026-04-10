@@ -3,50 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+      <title>Document</title>
 </head>
 <body>
 <!-- implementation de la barre de navigation -->
 <section>
+    <nav>
     <div>
         <h1>Restaurant Délice</h1>
     </div>
-    <nav>
+
         <ul>
-            <li><a href="">Accueil</a></li>
-            <li><a href="">A-Propos</a></li>
-            <li><a href="">Menu</a></li>
-            <li><a href="">Galerie</a></li>
-            <li><a href="">Contact</a></li>
-        </ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">A-Propos</a></li>
+    
+          <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul> 
     </nav>
     
+            
 </section>
 <!-- implementation de la rubrique ou section accueil  -->
-<sectio>
+<section id="accueil">
+
     <div>
         <h1>Bienvenue au restaurant Délice</h1>
         <p>Decouvrez des plats savoureux et une ambiance chaleureuse</p>
     </div>
 </section>
     <!-- implementation de la section a propos -->
-     <div>
-    <p>Ce restaurant offre une atmosphère chaleureuse et conviviale, idéale pour partager un bon moment entre amis ou en famille. Dès l’entrée, les clients sont accueillis avec le sourire et une décoration moderne qui invite à la détente. Le menu propose une variété de plats soigneusement préparés avec des ingrédients frais et de qualité. Chaque assiette est présentée avec élégance, mettant en valeur les saveurs locales et internationales. L’ambiance musicale douce complète parfaitement l’expérience culinaire et rend la visite encore plus agréable.
-        
-
-Le service est rapide et attentionné, avec un personnel toujours disponible pour conseiller les clients. Les spécialités du chef attirent particulièrement les gourmands en quête de nouvelles découvertes. Les desserts maison, savoureux et généreux, constituent une excellente façon de terminer le repas. Ce restaurant se distingue aussi par ses prix accessibles, adaptés à tous les budgets. C’est un lieu parfait pour célébrer une occasion spéciale ou simplement profiter d’un repas délicieux dans un cadre accueillant.</p>
-  </div>
+   <section>
+   
+<div>
+    <p>Restaurant delice vous accueil dans un cadre chaleureux et moderne , ideal pour partagerdes moments inoubliable en famille</p>
+    <p>Que ce sooit pour un dejener rapide un diner romantique ou un evenement especial, restaurant s'adapte a tout vos envie, notre menu ricge et diversifié tous les gouts ,les amateurs des plats traditionnels aux passionnées de nouvelles decouvertes gastronimiques.nous mettons egalement a votre disposition   </p>
+</div>
+   </section>
   <section>
 
      <!-- implementation de la partie menu -->
-     <table border="5">
+     <table border="1">
     <tr>
-        <td>nom du plat</td>
-        <td>prix du plat</td>
+        <th>nom du plat</th>
+        <th>prix du plat</th>
     </tr>
     <tr>
-        <td>Brochette de boeuf</td>
-        <td>4000f</td>
+        <th>Brochette de boeuf</th>
+        <th>4000f</th>
       </tr>
 <tr>
     <th>burger fait maison</th>
@@ -54,7 +60,7 @@ Le service est rapide et attentionné, avec un personnel toujours disponible pou
 </tr>
  </table>
  <!-- implementation de la galerie -->
-  <section>
+  <section id="galerie">
     <img src="assets/WhatsApp Image 2026-04-03 at 16.54.5 - Copie.jpeg" alt="" srcset="">
   <img src="assets/WhatsApp Image 2026-04-03 at 16.54.5.jpeg" alt="" srcset="">
   <img src="assets/WhatsApp Image 2026-04-03 at 16.54.59.jpeg
@@ -62,7 +68,7 @@ Le service est rapide et attentionné, avec un personnel toujours disponible pou
   <section>
 
     <!-- implementation de la section contact -->
-     <form action="">
+     <form action="" id="contact">
         <label for="">Address email</label>
         <input type="email" name="" id="">
 
@@ -70,7 +76,7 @@ Le service est rapide et attentionné, avec un personnel toujours disponible pou
         y=<textarea name="" id=""></textarea>
 
         <button>Envoyer</button>
-     </form>
+     </form> 
 
    
 </body>
